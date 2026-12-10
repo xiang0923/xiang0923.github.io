@@ -3,376 +3,206 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>曾鼎翔｜Projects</title>
+  <title>作品集｜曾鼎翔 Xiang</title>
+  <meta name="description" content="曾鼎翔的研究、研討會、課程實作與 AI 競賽。">
+  <meta property="og:title" content="作品集｜曾鼎翔 Xiang">
+  <meta property="og:description" content="曾鼎翔的研究、研討會、課程實作與 AI 競賽。">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="enhancements.css">
-  <meta name="description" content="曾鼎翔的研究與作品：無人機多目標追蹤、CVGIP 2026、ESP32 智慧安防、BMduino 照護機器人、AI 競賽與課程報告。">
-  <meta property="og:title" content="曾鼎翔｜Projects">
-  <meta property="og:description" content="曾鼎翔的研究與作品：無人機多目標追蹤、CVGIP 2026、ESP32 智慧安防、BMduino 照護機器人、AI 競賽與課程報告。">
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #FFD700;
-      --dark-bg: #111;
-      --light: #f5f5f5;
-      --section-gap: 4rem;
-      --link-font: 1.2rem;
-      --card-radius: 20px;
-      --card-shadow: 0 6px 32px 0 rgba(0,0,0,0.13), 0 1.5px 4px 0 rgba(0,0,0,0.06);
-      --card-hover-shadow: 0 12px 36px 0 rgba(255,215,0,0.13), 0 2px 8px 0 rgba(0,0,0,0.12);
-      --tech-bg: rgba(255,255,255,0.10);
-      --tech-radius: 1.1rem;
-      --tech-padding: 0.23rem 0.85rem;
-      --tech-gap: 0.5rem;
-      --main-max-width: 860px;
-    }
-    * { margin:0; padding:0; box-sizing:border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Poppins',sans-serif;
-      background: var(--dark-bg);
-      color: var(--light);
-      opacity: 0;
-      animation: fadeIn 1s ease-out forwards;
-      line-height: 1.7;
-      min-height: 100vh;
-    }
-    @keyframes fadeIn { to { opacity: 1; } }
-    nav {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      background: var(--dark-bg);
-      padding: 1rem 0.1rem;
-      z-index: 100;
-      display: flex;
-      justify-content: flex-end;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.5);
-    }
-    .nav-links { display: flex; gap: 2rem; align-items: center; padding-right: 1.5rem; }
-    .nav-links a {
-      font-size: var(--link-font);
-      font-weight: 500;
-      text-transform: uppercase;
-      color: var(--light);
-      position: relative;
-      transition: color .3s, transform .3s;
-      text-decoration: none;
-      line-height: 1;
-      padding-top: 2px;
-      letter-spacing: 1.2px;
-    }
-    .nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: -4px; left: 0;
-      width: 100%; height: 3px;
-      background: var(--primary);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform .4s ease;
-    }
-    .nav-links a:hover, .nav-links a.active {
-      color: var(--primary);
-      transform: scale(1.07);
-    }
-    .nav-links a:hover::after, .nav-links a.active::after {
-      transform: scaleX(1);
-    }
-    main {
-    padding: 6rem 0.5vw 2rem 0.5vw;
-    width: 100%;
-    }
-    @keyframes slideIn { to { transform: translateY(0); opacity: 1; } }
-    h2 {
-      font-size: 2rem;
-      color: var(--primary);
-      margin-bottom: 1rem;
-      border-bottom: 2px solid rgba(255,255,255,0.23);
-      padding-bottom: 0.5rem;
-      letter-spacing: 1px;
-    }
-    .section { margin-bottom: var(--section-gap); }
-    .timeline {
-      position: relative;
-      padding-left: 2rem;
-      border-left: 2px solid var(--primary);
-      margin-top: 2rem;
-    }
-    .timeline-item {
-  margin-bottom: 2.2rem;
-  position: relative;
-  padding-left: 2.5rem;
-  background: rgba(255,255,255,0.04);
-  border-radius: var(--card-radius);
-  box-shadow: var(--card-shadow);
-  transition: box-shadow .18s, transform .16s;
-  padding-top: 1.2rem; 
-  padding-bottom: 1.1rem;
-  padding-right: 2vw;
-  padding-left: 3vw;
-  max-width: 100%;
-  animation: fadeInUp .65s cubic-bezier(.23,.7,.32,1.2);
-}
-    .timeline-item:hover {
-      box-shadow: var(--card-hover-shadow);
-      transform: translateY(-2px) scale(1.012);
-    }
-    @keyframes fadeInUp {
-      from { opacity:0; transform: translateY(30px);}
-      to { opacity:1; transform: none;}
-    }
-    .timeline-item::before {
-      content: '';
-      position: absolute; left: 0; top: 1.3rem;
-      width: 12px; height: 12px; background: var(--primary);
-      border-radius: 50%; box-shadow: 0 0 6px rgba(255,215,0,0.7);
-    }
-    .timeline-item h3 {
-      font-size: 1.32rem;
-      color: #fff;
-      margin-bottom: 0.2rem;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-    }
-    .timeline-item .date {
-      font-size: 1.05rem;
-      color: #aaa;
-      position: absolute;
-      right: 1.2rem;
-      top: 1.2rem;
-      font-weight: 500;
-      letter-spacing: 0.5px;
-    }
-    .timeline-item .desc {
-      font-size: 1.08rem;
-      color: #e6e6e6;
-      margin-top: 0.7rem;
-      line-height: 1.7;
-      margin-bottom: 0.1rem;
-      letter-spacing: 0.1px;
-    }
-    .tech-stack {
-      display: flex; flex-wrap: wrap; gap: var(--tech-gap);
-      margin-top: 0.6rem; margin-bottom: 0.2rem;
-    }
-    .tech-label {
-      background: var(--tech-bg);
-      color: var(--primary);
-      padding: var(--tech-padding);
-      border-radius: var(--tech-radius);
-      font-size: 0.92rem;
-      font-weight: 600;
-      letter-spacing: 0.4px;
-      margin-right: 0.08em;
-    }
-    .btn-outline {
-      display: inline-block;
-      margin-top: 0.4rem;
-      padding: 0.45rem 1.2rem;
-      font-size: 0.92rem;
-      border: 2px solid var(--light);
-      border-radius: 2rem;
-      background: transparent;
-      color: var(--light);
-      transition: background .3s, color .3s, box-shadow .25s;
-      font-weight: 500;
-      box-shadow: 0 1px 4px 0 rgba(255,215,0,0.08);
-    }
-    .btn-outline:hover {
-      background: var(--primary);
-      color: var(--dark-bg);
-      border-color: var(--primary);
-      box-shadow: 0 4px 14px rgba(255,215,0,0.22);
-    }
-    .report-preview { margin-top: 1.2rem; }
-    iframe, img { border-radius: 10px; }
-
-    #back-to-top {
-      position: fixed; bottom: 2.5rem; right: 2.5rem;
-      background: var(--primary); color: var(--dark-bg);
-      border: none; padding: 0.7rem 1.2rem;
-      border-radius: 2rem; cursor: pointer;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-      opacity: 0.84; transition: opacity .3s;
-      font-size: 1.18rem; font-weight: bold;
-      display: none; 
-      z-index: 888;
-    }
-    #back-to-top:hover { opacity: 1; }
-
-    footer {
-      text-align: center; padding: 2rem 0; background: var(--dark-bg);
-      color: #777; font-size: 0.8rem; margin-top: 2.5rem;
-    }
-    @media (max-width: 700px) {
-      main { padding: 5rem 0.5rem 1.5rem; }
-      .timeline-item { padding-right: 1.1rem; }
-      .nav-links { gap: 1.1rem; }
-      h2 { font-size: 1.28rem; }
-      .timeline-item h3 { font-size: 1.04rem;}
-      .timeline-item .date { font-size: 0.92rem; right: 0.5rem;}
-    }
-
-  </style>
-  <link rel="stylesheet" href="content-updates.css">
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="portfolio-pages.css">
 </head>
-<body>
+<body class="homepage portfolio-page">
   <a class="skip-link" href="#main-content">跳至主內容</a>
-  <nav aria-label="主要導覽">
-    <div class="nav-links">
-      <a href="./自我介紹.html">Home</a>
-      <a href="resume.html">Resume</a>
-      <a href="projects.html" class="active">Projects</a>
-      <a href="./about.html">ABOUT</a>
+  <header class="home-header">
+    <div class="home-wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Xiang 首頁">Xiang<span>.</span></a>
+      <nav class="home-nav" aria-label="主要導覽">
+        <a href="index.html">HOME</a>
+        <a href="resume.html">RESUME</a>
+        <a href="projects.html" aria-current="page">PROJECTS</a>
+        <a href="about.html">ABOUT</a>
+      </nav>
     </div>
-  </nav>
-  <main id="main-content" tabindex="-1">
-    <section id="projects" class="section">
-      <h2>Projects</h2>
-      <div class="timeline">
-        <div class="timeline-item content-update" id="csme-2026">
+  </header>
+  <main id="main-content" class="home-wrap portfolio-main" tabindex="-1">
+    <div id="projects" class="page-intro">
+      <h1>作品集<span aria-hidden="true">.</span></h1>
+      <p>從無人機行人追蹤、教室環境控制，到韌體實作與 AI 競賽。</p>
+      <nav class="portfolio-jumps" aria-label="作品分類">
+        <ul>
+          <li><a href="#research-projects">研究發表<span aria-hidden="true">↓</span></a></li>
+          <li><a href="#course-projects">課程實作<span aria-hidden="true">↓</span></a></li>
+          <li><a href="#competitions">競賽<span aria-hidden="true">↓</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <section id="research-projects" class="portfolio-section" aria-labelledby="research-projects-title">
+      <h2 id="research-projects-title">研究與研討會</h2>
+      <div class="portfolio-stack">
+        <article id="csme-2026" class="portfolio-item">
+          <p class="item-date">2026/12/04｜國立中正大學・工程論壇 E36-008</p>
           <h3>CSME 2026｜室內空氣品質、熱舒適與能耗協同控制</h3>
-          <div class="date">2026/12/04｜國立中正大學・工程論壇 E36-008</div>
-          <div class="desc">共同作者（第二作者），與支裕文、李意玲、鍾裕峯共同研究「結合多模態感測與邊緣預測之室內空氣品質、熱舒適與能耗協同控制」，於中國機械工程學會第 43 屆全國學術研討會交流。</div>
-          <div class="desc">研究結合熱感覺、CO₂ 濃度與功率預測，評估教室的空調設定與外氣通風方案，並規劃比較加權和與 Pareto 選解兩種策略。團隊已完成環境感測資料讀取、即時顯示與影像串流的初步功能測試。完整閉迴路整合、感測精度及控制成效仍待實場驗證。</div>
-          <div class="tech-stack"><span class="tech-label">邊緣運算</span><span class="tech-label">多模態感測</span><span class="tech-label">室內空氣品質</span><span class="tech-label">多目標控制</span></div>
-          <a href="assets/csme-certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">查看參與證明（PDF）</a>
-          <a href="assets/csme-venue.jpg" target="_blank" rel="noopener noreferrer" class="btn-outline">查看 CSME 會場照片</a>
-        </div>
-        <div class="timeline-item content-update" id="cvgip-2026">
+          <p class="item-role">第二作者</p>
+          <p class="item-lead">團隊已讓環境感測資料讀取、即時顯示與影像串流在原型上運作，完整控制成效仍待實場驗證。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>邊緣運算</li><li>多模態感測</li><li>室內空氣品質</li><li>多目標控制</li></ul>
+          <div class="item-links">
+            <a href="assets/csme-certificate.pdf" target="_blank" rel="noopener noreferrer" class="item-link">查看參與證明（PDF）</a>
+            <a href="assets/csme-venue.jpg" target="_blank" rel="noopener noreferrer" class="item-link">查看 CSME 會場照片</a>
+          </div>
+          <details class="item-details">
+            <summary>方法與驗證</summary>
+            <p>與支裕文、李意玲、鍾裕峯共同研究教室的空調設定與外氣通風。研究結合熱感覺、CO₂ 濃度及功率預測，規劃比較加權和與 Pareto 選解。完整閉迴路整合及感測精度仍待驗證。</p>
+          </details>
+        </article>
+        <article id="cvgip-2026" class="portfolio-item">
+          <p class="item-date">2026/08/30 – 2026/09/01</p>
           <h3>CVGIP 2026｜Refined ML-A2 無人機行人多目標追蹤</h3>
-          <div class="date">2026/08/30 – 2026/09/01｜口頭發表</div>
-          <div class="desc">第一作者曾鼎翔，與李意玲共同研究「基於精簡化 ML-A2 之 UAV 行人多目標追蹤身分重連」，於臺南舉行的第三十九屆電腦視覺、圖學暨影像處理研討會發表。結合 YOLO26m、OSNet 與 LightGBM，以 17 維候選配對特徵處理遮擋後的身分重連，並搭配 Adaptive-v4 邊界框輸出策略。<br><strong>研究結果：</strong>15 組 AirSim 受控序列的宏平均 IDF1 為 0.9013、MOTA 為 0.8724。這 15 組包含模型開發序列，部分場景的表現仍低於 BoT-SORT。<br><strong>簡報補充驗證：</strong>在 VisDrone test-dev 的行人軌跡評估中，mAP 從內部基準的 12.40% 提升到 15.96%，低於 BoT-SORT 的 17.18%。測試前已固定重連模型與門檻，偵測器則已用 VisDrone 訓練與驗證資料訓練。</div>
-          <div class="tech-stack"><span class="tech-label">電腦視覺</span><span class="tech-label">YOLO26m</span><span class="tech-label">OSNet</span><span class="tech-label">LightGBM</span><span class="tech-label">AirSim</span><span class="tech-label">17 維特徵</span></div>
-          <a href="assets/cvgip-paper.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">閱讀研討會論文（PDF）</a>
-          <a href="assets/cvgip-slides.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">閱讀發表簡報（PDF）</a>
-          <a href="assets/cvgip-certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">查看發表證明（PDF）</a>
-        </div>
-        <div class="timeline-item content-update" id="uav-thesis">
+          <p class="item-role">第一作者・口頭發表</p>
+          <p class="item-lead">15 組 AirSim 序列的宏平均 IDF1 為 0.9013。VisDrone test-dev 的行人軌跡 mAP 由內部基準的 12.40% 升至 15.96%。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>電腦視覺</li><li>YOLO26m</li><li>OSNet</li><li>LightGBM</li><li>AirSim</li><li>17 維特徵</li></ul>
+          <div class="item-links">
+            <a href="assets/cvgip-paper.pdf" target="_blank" rel="noopener noreferrer" class="item-link">閱讀研討會論文（PDF）</a>
+            <a href="assets/cvgip-slides.pdf" target="_blank" rel="noopener noreferrer" class="item-link">閱讀發表簡報（PDF）</a>
+            <a href="assets/cvgip-certificate.pdf" target="_blank" rel="noopener noreferrer" class="item-link">查看發表證明（PDF）</a>
+          </div>
+          <details class="item-details">
+            <summary>方法與驗證</summary>
+            <p>與李意玲共同研究遮擋後的行人身分重連。以 YOLO26m、OSNet 和 LightGBM 的 17 維配對特徵，搭配 Adaptive-v4 邊界框輸出。15 組 AirSim 序列含模型開發資料，宏平均 MOTA 為 0.8724，部分場景表現低於 BoT-SORT。VisDrone 測試前已固定重連模型與門檻，偵測器曾以 VisDrone 訓練與驗證資料訓練。BoT-SORT 的 mAP 為 17.18%。</p>
+          </details>
+        </article>
+        <article id="uav-thesis" class="portfolio-item">
+          <p class="item-date">2026/06/13｜成果報告</p>
           <h3>專題製作｜ML-A2 機器學習輔助身分重連</h3>
-          <div class="date">2026/06/13｜成果報告</div>
-          <div class="desc">以無人機視角下的行人多目標追蹤為主題，團隊成員為曾鼎翔、李意玲，指導教授為黃彥皓。整合 YOLO、OSNet、卡爾曼濾波與匈牙利演算法，在一般資料關聯與幾何補救之間加入 21 維 LightGBM 候選配對分類。<br>三個完全排除於模型開發的 AirSim 測試序列中，IDF1 分別由 0.2785／0.2511／0.2333 提升至 0.8047／0.9268／0.4896，身分切換與軌跡碎片化亦下降；但錯誤輸出增加、MOTA 下降。此為畢業專題版本，與後續 17 維研討會版本的設定不同，數值不直接比較。</div>
-          <div class="tech-stack"><span class="tech-label">多目標追蹤</span><span class="tech-label">21 維特徵</span><span class="tech-label">候選配對</span><span class="tech-label">留出測試</span><span class="tech-label">消融實驗</span></div>
-
-        </div>
-
-        <div class="timeline-item" data-tech="Python,LightGBM,GPU,FeatureEngineering">
-          <h3>2025永豐AI GO競賽：股神對決</h3>
-          <div class="date">2025/03 – 2025/05</div>
-          <div class="desc">參加以 AI 預測台灣股市飆股增長型股票競賽，負責資料清理、特徵工程與 LightGBM 模型訓練，並以 F1-score 作為評估指標提交預測結果。</div>
-          <div class="tech-stack">
-            <span class="tech-label">Python</span>
-            <span class="tech-label">LightGBM</span>
-            <span class="tech-label">XGBoost</span>
-            <span class="tech-label">Optuna</span>
-            <span class="tech-label">資料清理</span>
-            <span class="tech-label">特徵工程</span>
-          </div>
-          <a href="project1.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">下載詳細介紹</a>
-          <div class="report-preview">
-            <iframe src="project1.pdf" width="100%" height="680" style="border:1px solid rgba(255,255,255,0.12);" allowfullscreen loading="lazy" title="作品報告预覽"></iframe>
-          </div>
-        </div>
-        <div class="timeline-item" data-tech="Python,LightGBM,GPU,Statistics">
-          <h3>AI CUP 2025 春季賽－桌球智慧球拍資料的精準分析競賽</h3>
-          <div class="date">2025/05 – 2025/06</div>
-          <div class="desc">使用 GPU 加速執行 LightGBM 分類器，結合基本統計特徵完成三折交叉驗證，產生競賽提交檔 submission.csv，並保留提交紀錄與程式碼。</div>
-          <div class="tech-stack">
-            <span class="tech-label">Python</span>
-            <span class="tech-label">LightGBM</span>
-            <span class="tech-label">Pandas</span>
-            <span class="tech-label">NumPy</span>
-            <span class="tech-label">Scikit-learn</span>
-            <span class="tech-label">交叉驗證</span>
-            <span class="tech-label">特徵工程</span>
-            <span class="tech-label">Joblib</span>
-            <span class="tech-label">GPU</span>
-          </div>
-          <a href="full_pipeline.py" download class="btn-outline">下載程式碼</a>
-          <div class="report-preview">
-            <img src="submission_history.png" alt="Submission History" style="width:100%;border:1px solid rgba(255,255,255,0.12);" loading="lazy">
-          </div>
-        </div>
+          <p class="item-role">共同完成畢業專題</p>
+          <p class="item-lead">三組留出的 AirSim 測試序列均提升 IDF1，身分切換與軌跡碎片化也下降。錯誤輸出增加，MOTA 則下降。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>多目標追蹤</li><li>21 維特徵</li><li>候選配對</li><li>留出測試</li><li>消融實驗</li></ul>
+          <details class="item-details">
+            <summary>方法與驗證</summary>
+            <p>團隊成員為曾鼎翔、李意玲，指導教授為黃彥皓。以 YOLO、OSNet、卡爾曼濾波和匈牙利演算法為基礎，加入 21 維 LightGBM 配對分類。三組序列的 IDF1 依序從 0.2785、0.2511、0.2333 提升至 0.8047、0.9268、0.4896。後續 17 維研討會版採不同實驗設定。</p>
+          </details>
+        </article>
       </div>
     </section>
-    <section class="section" id="course-projects"><h2>課程實作與研究筆記</h2><div class="timeline">
-        <div class="timeline-item content-update" id="esp32-guardian">
+    <section id="course-projects" class="portfolio-section" aria-labelledby="course-projects-title">
+      <h2 id="course-projects-title">課程實作與筆記</h2>
+      <div class="portfolio-stack">
+        <article id="esp32-guardian" class="portfolio-item">
+          <p class="item-date">課程實作</p>
           <h3>ESP32 Guardian Pro｜邊緣智慧安防監測</h3>
-          <div class="date">課程實作</div>
-          <div class="desc">與李意玲共同完成物聯網報告，整合 ESP32、PIR 人體感測、DHT11 溫濕度與 I2C LCD。以 MicroPython 建立本地事件判斷、網頁管理介面、Flash JSON 日誌與 NTP 自動警戒排程，並整合 LINE Messaging API 與 Google Sheets。設計重點為將耗時的網路通訊移至背景執行緒，降低對本地監測的阻塞。</div>
-          <div class="tech-stack"><span class="tech-label">ESP32</span><span class="tech-label">MicroPython</span><span class="tech-label">IRQ</span><span class="tech-label">多執行緒</span><span class="tech-label">Google Sheets</span><span class="tech-label">LINE Messaging API</span></div>
-
-        </div>
-        <div class="timeline-item content-update" id="bmduino-care">
+          <p class="item-role">與李意玲共同完成課程實作</p>
+          <p class="item-lead">完成可在裝置上判斷事件的監測原型，整合警戒排程、事件日誌、通知與網頁管理。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>ESP32</li><li>MicroPython</li><li>IRQ</li><li>多執行緒</li><li>Google Sheets</li><li>LINE Messaging API</li></ul>
+          <details class="item-details">
+            <summary>實作細節</summary>
+            <p>與李意玲共同完成物聯網報告，整合 ESP32、PIR 人體感測、DHT11 溫濕度與 I2C LCD。以 MicroPython 建立本地事件判斷、網頁管理介面、Flash JSON 日誌與 NTP 自動警戒排程，並整合 LINE Messaging API 與 Google Sheets。設計重點為將耗時的網路通訊移至背景執行緒，降低對本地監測的阻塞。</p>
+          </details>
+        </article>
+        <article id="bmduino-care" class="portfolio-item">
+          <p class="item-date">課程實作</p>
           <h3>BMduino｜小型智慧照護機器人</h3>
-          <div class="date">課程實作</div>
-          <div class="desc">整合六軸 IMU、溫濕度感測、OLED、觸控滑條與 Wi-Fi，建立活動狀態辨識、跌倒風險倒數及 SOS 警報原型。Flask Dashboard 顯示環境與裝置狀態，支援事件紀錄、CSV 保存、遠端測試警報與重置；韌體透過觸控優先、無效值過濾與開機保護時間改善操作與感測穩定性。</div>
-          <div class="tech-stack"><span class="tech-label">BMduino</span><span class="tech-label">I2C</span><span class="tech-label">IMU</span><span class="tech-label">OLED</span><span class="tech-label">Flask</span><span class="tech-label">HTTP</span></div>
-          <a href="assets/bmduino.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">閱讀實作簡報（PDF）</a><div class="report-preview"><img src="assets/bmduino.png" alt="BMduino 小型智慧照護機器人簡報封面" loading="lazy" width="1200" height="675"></div>
-        </div>
-        <div class="timeline-item content-update" id="mecanum">
+          <p class="item-lead">完成結合動作與環境感測的照護原型，支援跌倒風險倒數、SOS 警報與網頁紀錄。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>BMduino</li><li>I2C</li><li>IMU</li><li>OLED</li><li>Flask</li><li>HTTP</li></ul>
+          <div class="item-links">
+            <a href="assets/bmduino.pdf" target="_blank" rel="noopener noreferrer" class="item-link">閱讀實作簡報（PDF）</a>
+          </div>
+          <details class="item-details">
+            <summary>實作細節</summary>
+            <p>整合六軸 IMU、溫濕度感測、OLED、觸控滑條與 Wi-Fi，建立活動狀態辨識、跌倒風險倒數及 SOS 警報原型。Flask Dashboard 顯示環境與裝置狀態，支援事件紀錄、CSV 保存、遠端測試警報與重置；韌體透過觸控優先、無效值過濾與開機保護時間改善操作與感測穩定性。</p>
+          </details>
+          <details class="item-details">
+            <summary>查看簡報封面</summary>
+            <img src="assets/bmduino.png" alt="BMduino 小型智慧照護機器人簡報封面" loading="lazy" width="1200" height="675">
+          </details>
+        </article>
+        <article id="mecanum" class="portfolio-item">
+          <p class="item-date">課程實作紀錄</p>
           <h3>麥克納姆輪｜移動平台實作</h3>
-          <div class="date">課程實作紀錄</div>
-          <div class="desc">以實作影片記錄麥克納姆輪移動平台的操作展示。</div>
-          <div class="tech-stack"><span class="tech-label">機器人</span><span class="tech-label">移動平台</span><span class="tech-label">硬體實作</span></div>
-          <div class="report-preview"><video controls preload="metadata" playsinline aria-label="麥克納姆輪移動平台實作展示"><source src="assets/mecanum.mp4" type="video/mp4"><a href="assets/mecanum.mp4" target="_blank" rel="noopener noreferrer" class="btn-outline">下載實作影片（MP4）</a></video></div><p class="desc">影片為實作操作畫面。</p>
-        </div>
-        <div class="timeline-item content-update" id="circuit-design">
+          <p class="item-description">以實作影片記錄麥克納姆輪移動平台的操作展示。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>機器人</li><li>移動平台</li><li>硬體實作</li></ul>
+          <div class="item-links">
+            <a href="assets/mecanum.mp4" target="_blank" rel="noopener noreferrer" class="item-link">下載實作影片（MP4）</a>
+          </div>
+          <details class="item-details">
+            <summary>播放實作影片</summary>
+            <video controls preload="none" playsinline aria-label="麥克納姆輪實作展示"><source src="assets/mecanum.mp4" type="video/mp4">此瀏覽器無法播放影片。</video>
+          </details>
+        </article>
+        <article id="circuit-design" class="portfolio-item">
+          <p class="item-date">小組課程實作</p>
           <h3>電路設計與應用｜二極體與電晶體實驗</h3>
-          <div class="date">小組課程實作</div>
-          <div class="desc">整理二極體順向／逆向偏壓與 V-I 曲線、電晶體操作區及電路模擬。實作過程比較電阻與電壓設定，追查交流電有效值輸入差異造成的結果偏差，累積電路驗證與除錯經驗。</div>
-          <div class="tech-stack"><span class="tech-label">電路模擬</span><span class="tech-label">二極體</span><span class="tech-label">電晶體</span><span class="tech-label">除錯</span></div>
-
-        </div>
-        <div class="timeline-item content-update" id="post-humanism">
+          <p class="item-description">整理二極體順向／逆向偏壓與 V-I 曲線、電晶體操作區及電路模擬。實作過程比較電阻與電壓設定，追查交流電有效值輸入差異造成的結果偏差，累積電路驗證與除錯經驗。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>電路模擬</li><li>二極體</li><li>電晶體</li><li>除錯</li></ul>
+        </article>
+        <article id="post-humanism" class="portfolio-item">
+          <p class="item-date">生成美學與數位時代的藝術實踐｜小組創作</p>
           <h3>機器與人類的界線｜Post-Humanism</h3>
-          <div class="date">生成美學與數位時代的藝術實踐｜小組創作</div>
-          <div class="desc">以 2049 年人機共存為背景，探索身體改造、意識上傳與科技倫理。團隊以 ChatGPT 協助發展提示詞、腳本與旁白，由教師協助以 Sora 產生影像素材，再以 CapCut 進行剪輯、字幕、配樂及節奏調整；作品重點為 AI 協作流程與人文反思。</div>
-          <div class="tech-stack"><span class="tech-label">生成式 AI</span><span class="tech-label">Prompt 設計</span><span class="tech-label">Sora</span><span class="tech-label">CapCut</span><span class="tech-label">敘事與剪輯</span></div>
-
-        </div>
-        <div class="timeline-item content-update" id="notebooklm-study">
+          <p class="item-description">以 2049 年人機共存為背景，探索身體改造、意識上傳與科技倫理。團隊以 ChatGPT 協助發展提示詞、腳本與旁白，由教師協助以 Sora 產生影像素材，再以 CapCut 進行剪輯、字幕、配樂及節奏調整；作品重點為 AI 協作流程與人文反思。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>生成式 AI</li><li>Prompt 設計</li><li>Sora</li><li>CapCut</li><li>敘事與剪輯</li></ul>
+        </article>
+        <article id="notebooklm-study" class="portfolio-item">
+          <p class="item-date">小組課程報告</p>
           <h3>NotebookLM｜應用與比較分析</h3>
-          <div class="date">小組課程報告</div>
-          <div class="desc">與李意玲共同整理以來源資料為核心的 AI 研究工作流程，探討資料匯入、摘要、問答、來源回溯與多種內容輸出，並比較其他 AI 工具的使用情境、優缺點及查證方式。</div>
-          <div class="tech-stack"><span class="tech-label">工具比較</span><span class="tech-label">資料整理</span><span class="tech-label">來源查證</span><span class="tech-label">簡報表達</span></div>
-
-        </div>
-        <div class="timeline-item content-update" id="uav-literature">
+          <p class="item-description">與李意玲共同整理以來源資料為核心的 AI 研究工作流程，探討資料匯入、摘要、問答、來源回溯與多種內容輸出，並比較其他 AI 工具的使用情境、優缺點及查證方式。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>工具比較</li><li>資料整理</li><li>來源查證</li><li>簡報表達</li></ul>
+        </article>
+        <article id="uav-literature" class="portfolio-item">
+          <p class="item-date">文獻導讀報告</p>
           <h3>無人機公共監控｜三維點雲與神經模糊分類器</h3>
-          <div class="date">文獻導讀報告</div>
-          <div class="desc">導讀「Drone-based Public Surveillance Using 3D Point Clouds and Neuro-Fuzzy Classifier」，整理影像前處理、YOLO 人物偵測、骨架與多特徵擷取、QDA 及神經模糊分類流程。此項為既有文獻的課堂整理，原論文的實驗成果不列為個人研發成績。</div>
-          <div class="tech-stack"><span class="tech-label">文獻閱讀</span><span class="tech-label">UAV</span><span class="tech-label">3D Point Clouds</span><span class="tech-label">QDA</span><span class="tech-label">Neuro-Fuzzy</span></div>
-
-        </div>
-        <div class="timeline-item content-update" id="medical-ai-study">
+          <p class="item-description">導讀「Drone-based Public Surveillance Using 3D Point Clouds and Neuro-Fuzzy Classifier」，整理影像前處理、YOLO 人物偵測、骨架與多特徵擷取、QDA 及神經模糊分類流程。此項為既有文獻的課堂整理，原論文的實驗成果不列為個人研發成績。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>文獻閱讀</li><li>UAV</li><li>3D Point Clouds</li><li>QDA</li><li>Neuro-Fuzzy</li></ul>
+        </article>
+        <article id="medical-ai-study" class="portfolio-item">
+          <p class="item-date">課程報告</p>
           <h3>人工智慧在醫學中的應用｜因果性與可解釋性</h3>
-          <div class="date">課程報告</div>
-          <div class="desc">整理醫療 AI 的應用情境，從因果推論、模型可解釋性、資料偏差與隱私等角度討論研究挑戰，練習文獻彙整與跨領域議題表達。</div>
-          <div class="tech-stack"><span class="tech-label">醫療 AI 議題</span><span class="tech-label">可解釋性</span><span class="tech-label">因果推論</span><span class="tech-label">研究倫理</span></div>
-
-        </div>
-        <div class="timeline-item content-update" id="museum-study">
+          <p class="item-description">整理醫療 AI 的應用情境，從因果推論、模型可解釋性、資料偏差與隱私等角度討論研究挑戰，練習文獻彙整與跨領域議題表達。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>醫療 AI 議題</li><li>可解釋性</li><li>因果推論</li><li>研究倫理</li></ul>
+        </article>
+        <article id="museum-study" class="portfolio-item">
+          <p class="item-date">與曾榆翔共同完成之課程報告</p>
           <h3>新科技媒體下的博物館、觀眾與組織變革</h3>
-          <div class="date">與曾榆翔共同完成之課程報告</div>
-          <div class="desc">從數位科技與新媒體的角度，整理博物館展示、觀眾互動、線上參與及組織轉型等議題，透過案例分析練習將技術發展與文化場域連結。</div>
-          <div class="tech-stack"><span class="tech-label">數位轉型</span><span class="tech-label">新媒體</span><span class="tech-label">案例分析</span></div>
-
-        </div>
-        <div class="timeline-item content-update" id="ecommerce-study">
+          <p class="item-description">從數位科技與新媒體的角度，整理博物館展示、觀眾互動、線上參與及組織轉型等議題，透過案例分析練習將技術發展與文化場域連結。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>數位轉型</li><li>新媒體</li><li>案例分析</li></ul>
+        </article>
+        <article id="ecommerce-study" class="portfolio-item">
+          <p class="item-date">計算機概論｜小組課程報告</p>
           <h3>網路購物｜電子商務與使用者行為</h3>
-          <div class="date">計算機概論｜小組課程報告</div>
-          <div class="desc">與沈立承、曾榆翔共同整理電子商務的應用、消費者購物動機、便利性及交易安全與個人隱私議題，培養基礎資訊素養與團隊簡報能力。</div>
-          <div class="tech-stack"><span class="tech-label">電子商務</span><span class="tech-label">資訊素養</span><span class="tech-label">使用者行為</span></div>
-
-        </div>
-    </div></section>
+          <p class="item-description">與沈立承、曾榆翔共同整理電子商務的應用、消費者購物動機、便利性及交易安全與個人隱私議題，培養基礎資訊素養與團隊簡報能力。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>電子商務</li><li>資訊素養</li><li>使用者行為</li></ul>
+        </article>
+      </div>
+    </section>
+    <section id="competitions" class="portfolio-section" aria-labelledby="competitions-title">
+      <h2 id="competitions-title">競賽</h2>
+      <div class="portfolio-stack">
+        <article id="sinopac-ai" class="portfolio-item">
+          <p class="item-date">2025/03 – 2025/05</p>
+          <h3>2025 永豐 AI GO競賽：股神對決</h3>
+          <p class="item-role">負責資料清理、特徵工程與模型訓練</p>
+          <p class="item-lead">以 LightGBM 提交股票預測結果，競賽以 F1-score 評估。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>Python</li><li>LightGBM</li><li>XGBoost</li><li>Optuna</li><li>資料清理</li><li>特徵工程</li></ul>
+          <div class="item-links">
+            <a href="project1.pdf" target="_blank" rel="noopener noreferrer" class="item-link">查看競賽報告（PDF）</a>
+          </div>
+        </article>
+        <article id="ai-cup-2025" class="portfolio-item">
+          <p class="item-date">2025/05 – 2025/06</p>
+          <h3>AI CUP 2025 春季賽－桌球智慧球拍資料的精準分析競賽</h3>
+          <p class="item-role">模型訓練與驗證</p>
+          <p class="item-lead">用 LightGBM 完成三折交叉驗證並產出提交檔。程式碼與提交紀錄可查閱。</p>
+          <ul class="portfolio-tags" aria-label="技術與主題"><li>Python</li><li>LightGBM</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>交叉驗證</li><li>特徵工程</li><li>Joblib</li><li>GPU</li></ul>
+          <div class="item-links">
+            <a href="full_pipeline.py" download class="item-link">下載程式碼</a>
+          </div>
+          <details class="item-details">
+            <summary>查看提交紀錄</summary>
+            <img src="submission_history.png" alt="AI CUP 桌球智慧球拍競賽提交紀錄" loading="lazy">
+          </details>
+        </article>
+      </div>
+    </section>
   </main>
-  <footer>
-    © 2026 曾鼎翔 | Powered by GitHub Pages
+  <footer class="home-footer">
+    <div class="home-wrap">© 2026 曾鼎翔 · Powered by GitHub Pages</div>
   </footer>
-  <script src="enhancements.js"></script>
 </body>
 </html>

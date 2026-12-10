@@ -3,347 +3,222 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>曾鼎翔｜履歷</title>
+  <title>履歷｜曾鼎翔 Xiang</title>
+  <meta name="description" content="曾鼎翔的近期研究發表、實習與工作經歷、實作技能、學歷與榮譽。">
+  <meta property="og:title" content="履歷｜曾鼎翔 Xiang">
+  <meta property="og:description" content="曾鼎翔的近期研究發表、實習與工作經歷、實作技能、學歷與榮譽。">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="enhancements.css">
-  <meta name="description" content="曾鼎翔的學歷、專案技能、跨領域微學程、工作與生醫科技實習、研究發表及獎學金紀錄。">
-  <meta property="og:title" content="曾鼎翔｜履歷">
-  <meta property="og:description" content="曾鼎翔的學歷、專案技能、跨領域微學程、工作與生醫科技實習、研究發表及獎學金紀錄。">
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-<style>
-  :root { --primary:#FFD700; --dark-bg:#111; --light:#f5f5f5; --section-gap:4rem; --link-font: 1.6rem; }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  body{
-    font-family:'Poppins',sans-serif;
-    background:#1f1f1f;
-    color:var(--light);
-    opacity:0;
-    animation:fadeIn 1s ease-out forwards;
-  }
-  @keyframes fadeIn { to { opacity:1; } }
-  nav {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  background: var(--dark-bg);
-  padding: 1rem 0.1rem;
-  z-index: 100;
-  display: flex;
-  justify-content: flex-end;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
-}
-.nav-links {
-  display: flex;
-  gap: 2rem;
-  align-items: center;
-  padding-right: 1.5rem;
-}
-.nav-links a {
-  font-size: 1.3rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  color: var(--light);
-  position: relative;
-  transition: color .3s, transform .3s;
-  text-decoration: none;
-  line-height: 1;
-  padding-top: 2px;
-  letter-spacing: 1.2px;
-}
-.nav-links a::after {
-  content: '';
-  position: absolute;
-  bottom: -4px; left: 0;
-  width: 100%; height: 3px;
-  background: var(--primary);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform .4s ease;
-}
-.nav-links a:hover,
-.nav-links a.active {
-  color: var(--primary);
-  transform: scale(1.07);
-}
-.nav-links a:hover::after,
-.nav-links a.active::after {
-  transform: scaleX(1);
-}
-
-
-  main {
-    padding: 6rem 2rem 2rem;
-    width: 100%;
-    margin: 0;
-    transform: translateY(20px);
-    opacity: 0;
-    animation: slideIn 0.8s ease-out forwards;
-    animation-delay: 0.5s;
-  }
-  @keyframes slideIn { to { transform: translateY(0); opacity: 1; } }
-  h2 {
-    font-size: 2rem;
-    color: var(--primary);
-    margin-bottom: 0.5rem;
-    border-bottom: 2px solid rgba(255,255,255,0.3);
-    padding-bottom: 0.5rem;
-  }
-  .section { margin-bottom: var(--section-gap); }
-
-  .horizontal-timeline{
-    position:relative;
-    margin:3rem 0;
-    padding:2rem 0;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-  }
-  .horizontal-timeline::before{
-    content:'';
-    position:absolute;
-    top:50%;left:5%;right:5%;
-    height:4px;
-    background:linear-gradient(90deg,transparent,rgba(255,255,255,0.5),transparent);
-    transform:translateY(-50%);
-    opacity:0.5;
-    z-index:1;
-  }
-  .horizontal-timeline .event{
-    position:relative;
-    flex:1;
-    text-align:center;
-    z-index:2;
-  }
-  .horizontal-timeline .event .point{
-    display:inline-block;
-    width:16px; height:16px;
-    background:var(--primary);
-    border-radius:50%;
-    box-shadow:0 0 8px rgba(255,215,0,0.7);
-    position:relative;
-    top:-8px;
-    z-index:3;
-    transition:transform .3s;
-  }
-  .horizontal-timeline .event:hover .point{transform:scale(1.3);}
-  .horizontal-timeline .event::before{
-    content:'';
-    position:absolute;
-    top:50%; left:50%;
-    height:60px;
-    border-left:2px dashed rgba(255,255,255,0.3);
-    transform:translateX(-50%) translateY(0);
-    opacity:0.7;
-  }
-  .horizontal-timeline .event .label-top{
-    position:absolute;
-    bottom:100%;
-    left:50%;
-    transform:translateX(-50%);
-    background:rgba(30,30,30,0.8);
-    padding:0.6rem 1rem;
-    border-radius:6px;
-    font-size:0.9rem;
-    white-space:nowrap;
-    margin-bottom:0.8rem;
-    color:var(--light);
-    box-shadow:0 2px 6px rgba(0,0,0,0.5);
-  }
-  .horizontal-timeline .event .label-bottom{
-    position:absolute;
-    top:100%;
-    left:50%;
-    transform:translateX(-50%);
-    background:rgba(30,30,30,0.8);
-    padding:0.5rem 1rem;
-    border-radius:6px;
-    font-size:0.85rem;
-    white-space:nowrap;
-    margin-top:0.6rem;
-    color:var(--light);
-    box-shadow:0 2px 6px rgba(0,0,0,0.5);
-  }
-
-  .detail-list{margin-top:3rem;}
-  .timeline-item{margin-bottom:2rem;position:relative;padding-left:2.5rem;}
-  .timeline-item::before{content:'';position:absolute;left:0;top:0.5rem;width:12px;height:12px;background:var(--primary);border-radius:50%;box-shadow:0 0 6px rgba(255,215,0,0.7);}
-  .timeline-item h3{font-size:1.4rem;color:#fff;margin-bottom:0.3rem;}
-  .timeline-item .sub{font-size:1.1rem;color:#ccc;margin-bottom:0.5rem;}
-  .timeline-item .date{font-size:1.1rem;color:#aaa;position:absolute;right:0;top:0;font-weight:500;}
-  .timeline-item .desc{font-size:1.1rem;color:#ddd;margin-top:0.3rem;line-height:1.4;}
-
-  footer{text-align:center;padding:2rem 0;color:#777;font-size:0.8rem;}
-</style>
-  <link rel="stylesheet" href="content-updates.css">
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="portfolio-pages.css">
 </head>
-<body>
+<body class="homepage portfolio-page">
   <a class="skip-link" href="#main-content">跳至主內容</a>
-  <nav aria-label="主要導覽">
-    <div class="nav-links">
-      <a href="./自我介紹.html">Home</a>
-      <a href="./resume.html" class="active">Resume</a>
-      <a href="./projects.html">Projects</a>
-      <a href="./about.html">ABOUT</a>
+  <header class="home-header">
+    <div class="home-wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Xiang 首頁">Xiang<span>.</span></a>
+      <nav class="home-nav" aria-label="主要導覽">
+        <a href="index.html">HOME</a>
+        <a href="resume.html" aria-current="page">RESUME</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="about.html">ABOUT</a>
+      </nav>
     </div>
-  </nav>
-  <main id="main-content" tabindex="-1">
-    <section class="section" id="education">
-      <h2>學歷</h2>
-      <div class="timeline-item">
-        <h3>國立臺東大學 綠能與資訊科技學系 | 大學日間就讀中</h3>
-        <div class="date">2023/9 – 2027/6（預計）</div>
-      </div>
-      <div class="timeline-item">
-        <h3>市立松山工農 普通科 | 高中畢業</h3>
-        <div class="date">2021/9 – 2023/6</div>
-      </div>
-      <div class="timeline-item">
-        <h3>私立東山高中 資訊科技 | 國中(含)以下畢業</h3>
-        <div class="date">2018/9 – 2021/6</div>
-      </div>
+  </header>
+  <main id="main-content" class="home-wrap portfolio-main" tabindex="-1">
+    <div class="page-intro">
+      <h1>履歷<span aria-hidden="true">.</span></h1>
+      <p>曾鼎翔・國立臺東大學綠能與資訊科技學系</p>
+      <nav class="portfolio-jumps" aria-label="履歷分類">
+        <ul>
+          <li><a href="#publications">研究發表<span aria-hidden="true">↓</span></a></li>
+          <li><a href="#experience">實習與工作<span aria-hidden="true">↓</span></a></li>
+          <li><a href="#technical-skills">實作技能<span aria-hidden="true">↓</span></a></li>
+          <li><a href="#education">學歷<span aria-hidden="true">↓</span></a></li>
+          <li><a href="#honors">榮譽<span aria-hidden="true">↓</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <section id="publications" class="portfolio-section" aria-labelledby="publications-title">
+      <h2 id="publications-title">近期研究發表</h2>
+      <ul class="resume-list">
+        <li class="resume-entry">
+          <h3>CSME 2026｜室內空氣品質與能耗控制</h3>
+          <p class="item-date">2026/12/04・第二作者</p>
+          <p class="item-description">工程論壇 E36-008。<a href="projects.html#csme-2026">研究摘要與參與證明</a></p>
+        </li>
+        <li class="resume-entry">
+          <h3>CVGIP 2026｜無人機行人多目標追蹤</h3>
+          <p class="item-date">2026/08 – 2026/09・第一作者・口頭發表</p>
+          <p class="item-description">Refined ML-A2 行人身分重連。<a href="projects.html#cvgip-2026">研究成果與簡報</a></p>
+        </li>
+      </ul>
     </section>
-    <section class="section" id="skills">
-      <h2>修課清單</h2>
-      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">計算機概論</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">Python</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">Java</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">電路學</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">電子學</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">物理實驗</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">化學實驗</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">生物實驗</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">生成美學與數位時代的藝術實踐</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">HTML / CSS</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">生活與生物科技</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">數位電路設計</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">資訊媒體素養及理論</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">新興科技與當代社會</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">綠色科技及實作</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">電路設計及應用</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">能源管理系統</span>
-        <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">熱力學</span>
-      </div>
-    </section>
-    <section class="section" id="microprograms">
-      <h2>跨領域微學程</h2>
-      <div class="timeline-item content-update"><h3>綠能永續與 AI 資訊科技</h3><div class="date">2026/06｜完成</div><div class="desc">國立臺東大學跨領域微學程。</div></div>
-      <div class="timeline-item content-update"><h3>永續再生能源發展與數位資訊科技應用</h3><div class="date">2026/06｜完成</div><div class="desc">國立臺東大學跨領域微學程。</div></div>
-      <div class="timeline-item content-update"><h3>永續淨零實踐</h3><div class="date">2026/10｜完成</div><div class="desc">國立臺東大學跨領域微學程。</div></div>
-      <div class="timeline-item content-update"><h3>在地數位治理</h3><div class="date">2026/06｜完成</div><div class="desc">國立臺東大學跨領域微學程。</div></div>
-    </section>
-    <section class="section" id="technical-skills">
-      <h2>專案實作技能</h2>
-      <div class="timeline-item"><h3>AI 與資料分析</h3><div class="desc">Python、Pandas、NumPy、LightGBM、特徵工程、交叉驗證；YOLO、OSNet 與多目標追蹤實驗。</div></div>
-      <div class="timeline-item"><h3>韌體與物聯網</h3><div class="desc">ESP32、MicroPython、BMduino、I2C 感測整合、OLED／LCD、HTTP 通訊與 Flask Dashboard。</div></div>
-      <div class="timeline-item"><h3>研究與表達</h3><div class="desc">AirSim 受控實驗、研究指標分析、消融實驗、文獻導讀與研討會口頭發表。</div></div>
-      <p><a href="projects.html">查看專案與課程作品 →</a></p>
-    </section>
-    <section class="section" id="experience">
-      <h2>工作經驗 & 實習</h2>
-      <div class="horizontal-timeline" tabindex="0" role="region" aria-label="工作經歷時間軸，可左右捲動">
-        <div class="event">
-          <div class="label-top">內場PT<br>2023/5 – 2023/6</div>
-          <div class="point"></div>
-          <div class="label-bottom">亞洲藏壽司股份有限公司</div>
-        </div>
-        <div class="event">
-          <div class="label-top">佈置人員<br>2023/7 – 2023/7</div>
-          <div class="point"></div>
-          <div class="label-bottom">緯帝有限公司</div>
-        </div>
-        <div class="event">
-          <div class="label-top">餐飲服務生<br>2023/7 – 2023/9</div>
-          <div class="point"></div>
-          <div class="label-bottom">國聯大飯店股份有限公司</div>
-        </div>
-        <div class="event">
-          <div class="label-top">搬運人員<br>2024/1 – 2024/2</div>
-          <div class="point"></div>
-          <div class="label-bottom">佳芳國際有限公司</div>
-        </div>
-        <div class="event">
-          <div class="label-top">工讀生<br>2024/7 – 2024/8</div>
-          <div class="point"></div>
-          <div class="label-bottom">臺北市稅捐稽徵處內湖分處</div>
-        </div>
-        <div class="event">
-          <div class="label-top">清潔人員<br>2025/1</div>
-          <div class="point"></div>
-          <div class="label-bottom">吉茂國際股份有限公司</div>
-        </div>
-        <div class="event">
-          <div class="label-top">資訊工讀生<br>2025/7 - 2025/9</div>
-          <div class="point"></div>
-          <div class="label-bottom">曜祥網技股份有限公司</div>
-        </div>
-        <div class="event"><div class="label-top">生醫科技見習生<br>2026/7 – 2026/8</div><div class="point"></div><div class="label-bottom">康得漢股份有限公司</div></div>
-      </div>
-      <div class="detail-list">
-        <div class="timeline-item content-update"><h3>生醫創新科技見習生 – 康得漢股份有限公司</h3><div class="date">2026/07/01 – 2026/08/31</div><div class="sub">115 年青年創業家見習計畫</div><div class="desc">參與生醫科技專案研發、實驗驗證與數據分析，累積跨領域團隊協作與問題解決經驗。</div></div>
-        <div class="timeline-item">
-          <h3>內場PT – 亞洲藏壽司股份有限公司</h3>
-          <div class="sub">日式廚房 ｜ 臺北市信義區</div>
-          <div class="date">2023/5 – 2023/6</div>
-          <div class="desc">擔任握壽司人員，協助料理準備與出餐。</div>
-        </div>
-        <div class="timeline-item">
-          <h3>佈置人員 – 緯帝有限公司</h3>
-          <div class="sub">物品租賃 ｜ 臺北市中山區</div>
-          <div class="date">2023/7 – 2023/7</div>
-          <div class="desc">負責場地佈置與設備搬運，確保活動順利進行。</div>
-        </div>
-        <div class="timeline-item">
-          <h3>餐飲服務生 – 國聯大飯店股份有限公司</h3>
-          <div class="sub">餐飲業 (100~500人) ｜ 臺北市大安區</div>
-          <div class="date">2023/7 – 2023/9</div>
-          <div class="desc">擔任咖啡廳外場服務生，提供餐點及顧客服務。</div>
-        </div>
-        <div class="timeline-item">
-          <h3>搬運人員 – 佳芳國際有限公司</h3>
-          <div class="sub">包裝物流 ｜ 臺北市內湖區</div>
-          <div class="date">2024/1 – 2024/2</div>
-          <div class="desc">進行物流包裝與貨物運送，提升出貨效率。</div>
-        </div>
-        <div class="timeline-item">
-          <h3>工讀生 – 臺北市稅捐稽徵處內湖分處</h3>
-          <div class="sub">法律服務 ｜ 臺北市內湖區</div>
-          <div class="date">2024/7 – 2024/8</div>
-          <div class="desc">整理稅務資料、列印稅單、郵件收發及民眾服務。</div>
-        </div>
-        <div class="timeline-item">
-          <h3>清潔人員 – 吉茂國際股份有限公司</h3>
-          <div class="sub">環境清潔 ｜ 新北市新莊區</div>
-          <div class="date">2025/1</div>
-          <div class="desc">臨時工，負責尾牙場地清潔及整理工作。</div>
-        </div>
-        <div class="timeline-item">
+    <section id="experience" class="portfolio-section" aria-labelledby="experience-title">
+      <h2 id="experience-title">實習與工作經歷</h2>
+      <ol class="resume-list">
+        <li class="resume-entry">
+          <h3>生醫創新科技見習生 – 康得漢股份有限公司</h3>
+          <p class="item-date">2026/07/01 – 2026/08/31</p>
+          <p class="item-sub">115 年青年創業家見習計畫</p>
+          <p class="item-description">參與生醫科技專案研發、實驗驗證與數據分析，累積跨領域團隊協作與問題解決經驗。</p>
+        </li>
+        <li class="resume-entry">
           <h3>資訊工讀生 – 曜祥網技股份有限公司</h3>
-          <div class="sub">FAE工程師 ｜ 台北市松山區</div>
-          <div class="date">2025/7 - 2025/9</div>
-          <div class="desc">資訊設備燒驗機與安裝，設備出倉、入倉設定，報修檢測作業。</div>
-        </div>
-      </div>
+          <p class="item-date">2025/7 - 2025/9</p>
+          <p class="item-sub">FAE 工程師 ｜ 臺北市松山區</p>
+          <p class="item-description">資訊設備燒驗機與安裝，設備出倉、入倉設定，報修檢測作業。</p>
+        </li>
+      </ol>
+      <details class="resume-archive item-details">
+        <summary>查看較早的工作經歷（6 項）</summary>
+        <ol class="resume-list" start="3">
+        <li class="resume-entry">
+          <h3>清潔人員 – 吉茂國際股份有限公司</h3>
+          <p class="item-date">2025/1</p>
+          <p class="item-sub">環境清潔 ｜ 新北市新莊區</p>
+          <p class="item-description">臨時工，負責尾牙場地清潔及整理工作。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>工讀生 – 臺北市稅捐稽徵處內湖分處</h3>
+          <p class="item-date">2024/7 – 2024/8</p>
+          <p class="item-sub">法律服務 ｜ 臺北市內湖區</p>
+          <p class="item-description">整理稅務資料、列印稅單、郵件收發及民眾服務。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>搬運人員 – 佳芳國際有限公司</h3>
+          <p class="item-date">2024/1 – 2024/2</p>
+          <p class="item-sub">包裝物流 ｜ 臺北市內湖區</p>
+          <p class="item-description">進行物流包裝與貨物運送，提升出貨效率。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>餐飲服務生 – 國聯大飯店股份有限公司</h3>
+          <p class="item-date">2023/7 – 2023/9</p>
+          <p class="item-sub">餐飲業 (100~500人) ｜ 臺北市大安區</p>
+          <p class="item-description">擔任咖啡廳外場服務生，提供餐點及顧客服務。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>佈置人員 – 緯帝有限公司</h3>
+          <p class="item-date">2023/7 – 2023/7</p>
+          <p class="item-sub">物品租賃 ｜ 臺北市中山區</p>
+          <p class="item-description">負責場地佈置與設備搬運，確保活動順利進行。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>內場PT – 亞洲藏壽司股份有限公司</h3>
+          <p class="item-date">2023/5 – 2023/6</p>
+          <p class="item-sub">日式廚房 ｜ 臺北市信義區</p>
+          <p class="item-description">擔任握壽司人員，協助料理準備與出餐。</p>
+        </li>
+        </ol>
+      </details>
     </section>
-    <section class="section" id="honors">
-      <h2>研究發表與榮譽</h2>
-      <div class="timeline-item content-update">
-        <h3>CSME 2026｜第二作者</h3>
-        <div class="date">2026/12/04</div>
-        <div class="desc">室內空氣品質、熱舒適與能耗協同控制，工程論壇 E36-008。<a href="projects.html#csme-2026">查看研究摘要與參與證明 →</a></div>
-      </div>
-      <div class="timeline-item content-update"><h3>CVGIP 2026｜第一作者・口頭發表</h3><div class="date">2026/08 – 2026/09</div><div class="desc">基於精簡化 ML-A2 之 UAV 行人多目標追蹤身分重連。<a href="projects.html#cvgip-2026">查看研究成果 →</a></div></div>
-      <div class="timeline-item"><h3>綠色永續與應用科學創意競賽｜第三名</h3><div class="desc">2025 年競賽團隊成果。</div></div>
-      <div class="timeline-item content-update"><h3>國立臺東大學｜班級幹部嘉獎</h3><div class="date">2025/06 – 2026/06</div><div class="desc">擔任學藝、公關與副班長，於 113 學年度第 2 學期及 114 學年度兩學期各獲嘉獎一次。</div></div>
-      <div class="timeline-item"><h3>西新里獎學金</h3><div class="desc">113、114 學年度品學兼優獎學金。</div></div>
-      <div class="timeline-item"><h3>松山慈祐宮獎學金</h3><div class="desc">112 學年度第 2 學期、113 學年度第 1／2 學期、114 學年度第 1 學期。</div></div>
-      <p><a href="about.html#new-certificates">查看證書與學習紀錄 →</a></p>
+    <section id="technical-skills" class="portfolio-section" aria-labelledby="technical-skills-title">
+      <h2 id="technical-skills-title">實作技能</h2>
+      <ul class="resume-list">
+        <li class="resume-entry">
+          <h3>AI 與資料分析</h3>
+          <p class="item-description">Python、Pandas、NumPy、LightGBM、特徵工程、交叉驗證；YOLO、OSNet 與多目標追蹤實驗。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>韌體與物聯網</h3>
+          <p class="item-description">ESP32、MicroPython、BMduino、I2C 感測整合、OLED／LCD、HTTP 通訊與 Flask Dashboard。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>研究與表達</h3>
+          <p class="item-description">AirSim 受控實驗、研究指標分析、消融實驗、文獻導讀與研討會口頭發表。</p>
+        </li>
+      </ul>
     </section>
+    <section id="education" class="portfolio-section" aria-labelledby="education-title">
+      <h2 id="education-title">學歷</h2>
+      <ul class="resume-list">
+        <li class="resume-entry">
+          <h3>國立臺東大學 綠能與資訊科技學系 | 大學日間就讀中</h3>
+          <p class="item-date">2023/9 – 2027/6（預計）</p>
+        </li>
+        <li class="resume-entry">
+          <h3>市立松山工農 普通科 | 高中畢業</h3>
+          <p class="item-date">2021/9 – 2023/6</p>
+        </li>
+        <li class="resume-entry">
+          <h3>私立東山高中 資訊科技 | 國中(含)以下畢業</h3>
+          <p class="item-date">2018/9 – 2021/6</p>
+        </li>
+      </ul>
+    </section>
+    <section id="microprograms" class="portfolio-section" aria-labelledby="microprograms-title">
+      <h2 id="microprograms-title">跨領域微學程</h2>
+      <ul class="resume-list">
+        <li class="resume-entry">
+          <h3>綠能永續與 AI 資訊科技</h3>
+          <p class="item-date">2026/06｜完成</p>
+          <p class="item-description">國立臺東大學跨領域微學程。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>永續再生能源發展與數位資訊科技應用</h3>
+          <p class="item-date">2026/06｜完成</p>
+          <p class="item-description">國立臺東大學跨領域微學程。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>永續淨零實踐</h3>
+          <p class="item-date">2026/10｜完成</p>
+          <p class="item-description">國立臺東大學跨領域微學程。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>在地數位治理</h3>
+          <p class="item-date">2026/06｜完成</p>
+          <p class="item-description">國立臺東大學跨領域微學程。</p>
+        </li>
+      </ul>
+    </section>
+    <section id="honors" class="portfolio-section" aria-labelledby="honors-title">
+      <h2 id="honors-title">榮譽與獎學金</h2>
+      <ul class="resume-list">
+        <li class="resume-entry">
+          <h3>綠色永續與應用科學創意競賽｜第三名</h3>
+          <p class="item-description">2025 年競賽團隊成果。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>國立臺東大學｜班級幹部嘉獎</h3>
+          <p class="item-date">2025/06 – 2026/06</p>
+          <p class="item-description">擔任學藝、公關與副班長，於 113 學年度第 2 學期及 114 學年度兩學期各獲嘉獎一次。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>西新里獎學金</h3>
+          <p class="item-description">113、114 學年度品學兼優獎學金。</p>
+        </li>
+        <li class="resume-entry">
+          <h3>松山慈祐宮獎學金</h3>
+          <p class="item-description">112 學年度第 2 學期、113 學年度第 1／2 學期、114 學年度第 1 學期。</p>
+        </li>
+      </ul>
+    </section>
+    <section id="skills" class="portfolio-section" aria-labelledby="skills-title">
+      <h2 id="skills-title">修課紀錄</h2>
+      <ul class="portfolio-tags">
+        <li>計算機概論</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>電路學</li>
+        <li>電子學</li>
+        <li>物理實驗</li>
+        <li>化學實驗</li>
+        <li>生物實驗</li>
+        <li>生成美學與數位時代的藝術實踐</li>
+        <li>HTML / CSS</li>
+        <li>生活與生物科技</li>
+        <li>數位電路設計</li>
+        <li>資訊媒體素養及理論</li>
+        <li>新興科技與當代社會</li>
+        <li>綠色科技及實作</li>
+        <li>電路設計及應用</li>
+        <li>能源管理系統</li>
+        <li>熱力學</li>
+      </ul>
+    </section>
+    <p class="related-link"><a href="about.html#new-certificates">查看證書與學習紀錄 →</a></p>
   </main>
-  <footer>
-    © 2026 曾鼎翔 | Powered by GitHub Pages
+  <footer class="home-footer">
+    <div class="home-wrap">© 2026 曾鼎翔 · Powered by GitHub Pages</div>
   </footer>
-  <script src="enhancements.js"></script>
 </body>
 </html>

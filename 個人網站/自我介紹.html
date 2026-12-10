@@ -2,14 +2,14 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>曾鼎翔｜自我介紹</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="enhancements.css">
-  <meta name="description" content="曾鼎翔的個人網站，包括自我介紹、履歷、專案與關於我等內容。">
+  <meta name="description" content="曾鼎翔 Xiang｜國立臺東大學綠能與資訊科技學系。韌體、物聯網、AI 視覺研究與 CVGIP 2026 口頭發表。">
   <meta property="og:title" content="曾鼎翔｜自我介紹">
-  <meta property="og:description" content="歡迎瀏覽曾鼎翔的自我介紹。">
-  <link rel="icon" href="favicon.ico">
+  <meta property="og:description" content="曾鼎翔 Xiang｜國立臺東大學綠能與資訊科技學系。韌體、物聯網、AI 視覺研究與 CVGIP 2026 口頭發表。">
+
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
   <style>
@@ -143,11 +143,12 @@
     footer{padding:1.5rem;text-align:center;background:var(--dark-bg);font-size:1rem;color:#777;}
     #particle-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:50;}
   </style>
+  <link rel="stylesheet" href="content-updates.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">跳至主內容</a>
   <canvas id="particle-canvas"></canvas>
-  <nav>
+  <nav aria-label="主要導覽">
     <div class="nav-links">
       <a href="自我介紹.html" class="active">HOME</a>
       <a href="resume.html">RESUME</a>
@@ -155,6 +156,7 @@
       <a href="about.html">ABOUT</a>
     </div>
   </nav>
+  <main id="main-content" tabindex="-1" class="home-main">
   <section id="hero">
     <div class="hero-content fade-in-up">
       <div class="card-wrapper fade-in-left">
@@ -162,12 +164,12 @@
           <div class="card-face card-front">
             <div class="marquee-line"></div><div class="marquee-line"></div>
             <div class="card-content">
-              <img src="avatar.jpg" alt="Profile Photo" class="profile-photo" loading="lazy">
+              <img src="avatar.jpg" alt="曾鼎翔個人照片" class="profile-photo" loading="lazy">
               <h1>Xiang</h1>
               <div class="social-icons">
-                <a href="https://www.facebook.com/Disontseng?locale=zh_TW" target="_blank"><img src="sm_5afaf0c42f0c8.jpg" alt="Facebook" loading="lazy"></a>
-                <a href="https://www.instagram.com/xiang.9_23/" target="_blank"><img src="images.jpg" alt="Instagram" loading="lazy"></a>
-                <a href="https://line.me/ti/p/XJdRsXUtG5" target="_blank"><img src="sm_5b321ca4f02e2.jpg" alt="Line" loading="lazy"></a>
+                <a href="https://www.facebook.com/Disontseng?locale=zh_TW" target="_blank" rel="noopener noreferrer"><img src="sm_5afaf0c42f0c8.jpg" alt="Facebook" loading="lazy"></a>
+                <a href="https://www.instagram.com/xiang.9_23/" target="_blank" rel="noopener noreferrer"><img src="images.jpg" alt="Instagram" loading="lazy"></a>
+                <a href="https://line.me/ti/p/XJdRsXUtG5" target="_blank" rel="noopener noreferrer"><img src="sm_5b321ca4f02e2.jpg" alt="Line" loading="lazy"></a>
                 <a href="mailto:disontseng@gmail.com"><img src="images (1).jpg" alt="Email" loading="lazy"></a>
               </div>
             </div>
@@ -175,12 +177,12 @@
           <div class="card-face card-back">
             <div class="marquee-line"></div><div class="marquee-line"></div>
             <div class="card-content">
-              <img src="avatar.jpg" alt="Profile Photo" class="profile-photo" loading="lazy">
+              <img src="avatar.jpg" alt="曾鼎翔個人照片" class="profile-photo" loading="lazy">
               <h1>Xiang</h1>
               <div class="social-icons">
-                <a href="https://www.facebook.com/Disontseng?locale=zh_TW" target="_blank"><img src="sm_5afaf0c42f0c8.jpg" alt="Facebook" loading="lazy"></a>
-                <a href="https://www.instagram.com/xiang.9_23/" target="_blank"><img src="images.jpg" alt="Instagram" loading="lazy"></a>
-                <a href="https://line.me/ti/p/XJdRsXUtG5" target="_blank"><img src="sm_5b321ca4f02e2.jpg" alt="Line" loading="lazy"></a>
+                <a href="https://www.facebook.com/Disontseng?locale=zh_TW" target="_blank" rel="noopener noreferrer"><img src="sm_5afaf0c42f0c8.jpg" alt="Facebook" loading="lazy"></a>
+                <a href="https://www.instagram.com/xiang.9_23/" target="_blank" rel="noopener noreferrer"><img src="images.jpg" alt="Instagram" loading="lazy"></a>
+                <a href="https://line.me/ti/p/XJdRsXUtG5" target="_blank" rel="noopener noreferrer"><img src="sm_5b321ca4f02e2.jpg" alt="Line" loading="lazy"></a>
                 <a href="mailto:disontseng@gmail.com"><img src="images (1).jpg" alt="Email" loading="lazy"></a>
               </div>
             </div>
@@ -189,14 +191,15 @@
       </div>
       <div class="hero-text fade-in-right">
         <h1>Hello, I'm 曾鼎翔</h1>
-        <p>韌體 & AI 愛好者 / 台東大學 綠資系</p>
+        <p>韌體・IoT・AI 視覺 / 臺東大學 綠資系</p>
         <button class="btn btn-primary" onclick="window.location.href='resume.html'">RESUME</button>
         <button class="btn btn-outline" onclick="window.location.href='projects.html'">PROJECTS</button>
       </div>
     </div>
   </section>
+  </main>
   <footer>
-    © 2025 曾鼎翔 | Powered by GitHub Pages
+    © 2026 曾鼎翔 | Powered by GitHub Pages
   </footer>
   <script>
     const canvas=document.getElementById('particle-canvas'),ctx=canvas.getContext('2d');let particles=[];const colors=['#FFD700','#FFA500','#FFF'];

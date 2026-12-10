@@ -2,14 +2,14 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>曾鼎翔｜Projects</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="enhancements.css">
-  <meta name="description" content="曾鼎翔的個人網站，包括自我介紹、履歷、專案與關於我等內容。">
+  <meta name="description" content="曾鼎翔的研究與作品：無人機多目標追蹤、CVGIP 2026、ESP32 智慧安防、BMduino 照護機器人、AI 競賽與課程報告。">
   <meta property="og:title" content="曾鼎翔｜Projects">
-  <meta property="og:description" content="歡迎瀏覽曾鼎翔的Projects。">
-  <link rel="icon" href="favicon.ico">
+  <meta property="og:description" content="曾鼎翔的研究與作品：無人機多目標追蹤、CVGIP 2026、ESP32 智慧安防、BMduino 照護機器人、AI 競賽與課程報告。">
+
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -216,10 +216,11 @@
     }
 
   </style>
+  <link rel="stylesheet" href="content-updates.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">跳至主內容</a>
-  <nav>
+  <nav aria-label="主要導覽">
     <div class="nav-links">
       <a href="./自我介紹.html">Home</a>
       <a href="resume.html">Resume</a>
@@ -231,6 +232,32 @@
     <section id="projects" class="section">
       <h2>Projects</h2>
       <div class="timeline">
+        <div class="timeline-item content-update" id="csme-2026">
+          <h3>CSME 2026｜室內空氣品質、熱舒適與能耗協同控制</h3>
+          <div class="date">2026/12/04｜國立中正大學・工程論壇 E36-008</div>
+          <div class="desc">共同作者（第二作者），與支裕文、李意玲、鍾裕峯共同研究「結合多模態感測與邊緣預測之室內空氣品質、熱舒適與能耗協同控制」，於中國機械工程學會第 43 屆全國學術研討會交流。</div>
+          <div class="desc">研究結合熱感覺、CO₂ 濃度與功率預測，評估教室的空調設定與外氣通風方案，並規劃比較加權和與 Pareto 選解兩種策略。團隊已完成環境感測資料讀取、即時顯示與影像串流的初步功能測試。完整閉迴路整合、感測精度及控制成效仍待實場驗證。</div>
+          <div class="tech-stack"><span class="tech-label">邊緣運算</span><span class="tech-label">多模態感測</span><span class="tech-label">室內空氣品質</span><span class="tech-label">多目標控制</span></div>
+          <a href="assets/csme-certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">查看參與證明（PDF）</a>
+          <a href="assets/csme-venue.jpg" target="_blank" rel="noopener noreferrer" class="btn-outline">查看 CSME 會場照片</a>
+        </div>
+        <div class="timeline-item content-update" id="cvgip-2026">
+          <h3>CVGIP 2026｜Refined ML-A2 無人機行人多目標追蹤</h3>
+          <div class="date">2026/08/30 – 2026/09/01｜口頭發表</div>
+          <div class="desc">第一作者曾鼎翔，與李意玲共同研究「基於精簡化 ML-A2 之 UAV 行人多目標追蹤身分重連」，於臺南舉行的第三十九屆電腦視覺、圖學暨影像處理研討會發表。結合 YOLO26m、OSNet 與 LightGBM，以 17 維候選配對特徵處理遮擋後的身分重連，並搭配 Adaptive-v4 邊界框輸出策略。<br><strong>研究結果：</strong>15 組 AirSim 受控序列的宏平均 IDF1 為 0.9013、MOTA 為 0.8724。這 15 組包含模型開發序列，部分場景的表現仍低於 BoT-SORT。<br><strong>簡報補充驗證：</strong>在 VisDrone test-dev 的行人軌跡評估中，mAP 從內部基準的 12.40% 提升到 15.96%，低於 BoT-SORT 的 17.18%。測試前已固定重連模型與門檻，偵測器則已用 VisDrone 訓練與驗證資料訓練。</div>
+          <div class="tech-stack"><span class="tech-label">電腦視覺</span><span class="tech-label">YOLO26m</span><span class="tech-label">OSNet</span><span class="tech-label">LightGBM</span><span class="tech-label">AirSim</span><span class="tech-label">17 維特徵</span></div>
+          <a href="assets/cvgip-paper.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">閱讀研討會論文（PDF）</a>
+          <a href="assets/cvgip-slides.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">閱讀發表簡報（PDF）</a>
+          <a href="assets/cvgip-certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">查看發表證明（PDF）</a>
+        </div>
+        <div class="timeline-item content-update" id="uav-thesis">
+          <h3>專題製作｜ML-A2 機器學習輔助身分重連</h3>
+          <div class="date">2026/06/13｜成果報告</div>
+          <div class="desc">以無人機視角下的行人多目標追蹤為主題，團隊成員為曾鼎翔、李意玲，指導教授為黃彥皓。整合 YOLO、OSNet、卡爾曼濾波與匈牙利演算法，在一般資料關聯與幾何補救之間加入 21 維 LightGBM 候選配對分類。<br>三個完全排除於模型開發的 AirSim 測試序列中，IDF1 分別由 0.2785／0.2511／0.2333 提升至 0.8047／0.9268／0.4896，身分切換與軌跡碎片化亦下降；但錯誤輸出增加、MOTA 下降。此為畢業專題版本，與後續 17 維研討會版本的設定不同，數值不直接比較。</div>
+          <div class="tech-stack"><span class="tech-label">多目標追蹤</span><span class="tech-label">21 維特徵</span><span class="tech-label">候選配對</span><span class="tech-label">留出測試</span><span class="tech-label">消融實驗</span></div>
+
+        </div>
+
         <div class="timeline-item" data-tech="Python,LightGBM,GPU,FeatureEngineering">
           <h3>2025永豐AI GO競賽：股神對決</h3>
           <div class="date">2025/03 – 2025/05</div>
@@ -243,15 +270,15 @@
             <span class="tech-label">資料清理</span>
             <span class="tech-label">特徵工程</span>
           </div>
-          <a href="project1.pdf" target="_blank" class="btn-outline">下載詳細介紹</a>
+          <a href="project1.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">下載詳細介紹</a>
           <div class="report-preview">
-            <iframe src="project1.pdf" width="100%" height="680" style="border:1px solid rgba(255,255,255,0.12);" allowfullscreen loading="lazy"></iframe>
+            <iframe src="project1.pdf" width="100%" height="680" style="border:1px solid rgba(255,255,255,0.12);" allowfullscreen loading="lazy" title="作品報告预覽"></iframe>
           </div>
         </div>
         <div class="timeline-item" data-tech="Python,LightGBM,GPU,Statistics">
           <h3>AI CUP 2025 春季賽－桌球智慧球拍資料的精準分析競賽</h3>
           <div class="date">2025/05 – 2025/06</div>
-          <div class="desc">使用 GPU 加速執行 LightGBM 分類器，結合基本統計特徵完成三折交叉驗證，最終輸出符合範本的 submission.csv，運行時間約 5 分鐘。</div>
+          <div class="desc">使用 GPU 加速執行 LightGBM 分類器，結合基本統計特徵完成三折交叉驗證，產生競賽提交檔 submission.csv，並保留提交紀錄與程式碼。</div>
           <div class="tech-stack">
             <span class="tech-label">Python</span>
             <span class="tech-label">LightGBM</span>
@@ -265,23 +292,87 @@
           </div>
           <a href="full_pipeline.py" download class="btn-outline">下載程式碼</a>
           <div class="report-preview">
-            <img src="submission_history.png" alt="Submission History" style="width:100%;border:1px solid rgba(255,255,255,0.12);" loading="lazy" / loading="lazy">
+            <img src="submission_history.png" alt="Submission History" style="width:100%;border:1px solid rgba(255,255,255,0.12);" loading="lazy">
           </div>
         </div>
       </div>
     </section>
+    <section class="section" id="course-projects"><h2>課程實作與研究筆記</h2><div class="timeline">
+        <div class="timeline-item content-update" id="esp32-guardian">
+          <h3>ESP32 Guardian Pro｜邊緣智慧安防監測</h3>
+          <div class="date">課程實作</div>
+          <div class="desc">與李意玲共同完成物聯網報告，整合 ESP32、PIR 人體感測、DHT11 溫濕度與 I2C LCD。以 MicroPython 建立本地事件判斷、網頁管理介面、Flash JSON 日誌與 NTP 自動警戒排程，並整合 LINE Messaging API 與 Google Sheets。設計重點為將耗時的網路通訊移至背景執行緒，降低對本地監測的阻塞。</div>
+          <div class="tech-stack"><span class="tech-label">ESP32</span><span class="tech-label">MicroPython</span><span class="tech-label">IRQ</span><span class="tech-label">多執行緒</span><span class="tech-label">Google Sheets</span><span class="tech-label">LINE Messaging API</span></div>
+
+        </div>
+        <div class="timeline-item content-update" id="bmduino-care">
+          <h3>BMduino｜小型智慧照護機器人</h3>
+          <div class="date">課程實作</div>
+          <div class="desc">整合六軸 IMU、溫濕度感測、OLED、觸控滑條與 Wi-Fi，建立活動狀態辨識、跌倒風險倒數及 SOS 警報原型。Flask Dashboard 顯示環境與裝置狀態，支援事件紀錄、CSV 保存、遠端測試警報與重置；韌體透過觸控優先、無效值過濾與開機保護時間改善操作與感測穩定性。</div>
+          <div class="tech-stack"><span class="tech-label">BMduino</span><span class="tech-label">I2C</span><span class="tech-label">IMU</span><span class="tech-label">OLED</span><span class="tech-label">Flask</span><span class="tech-label">HTTP</span></div>
+          <a href="assets/bmduino.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">閱讀實作簡報（PDF）</a><div class="report-preview"><img src="assets/bmduino.png" alt="BMduino 小型智慧照護機器人簡報封面" loading="lazy" width="1200" height="675"></div>
+        </div>
+        <div class="timeline-item content-update" id="mecanum">
+          <h3>麥克納姆輪｜移動平台實作</h3>
+          <div class="date">課程實作紀錄</div>
+          <div class="desc">以實作影片記錄麥克納姆輪移動平台的操作展示。</div>
+          <div class="tech-stack"><span class="tech-label">機器人</span><span class="tech-label">移動平台</span><span class="tech-label">硬體實作</span></div>
+          <div class="report-preview"><video controls preload="metadata" playsinline aria-label="麥克納姆輪移動平台實作展示"><source src="assets/mecanum.mp4" type="video/mp4"><a href="assets/mecanum.mp4" target="_blank" rel="noopener noreferrer" class="btn-outline">下載實作影片（MP4）</a></video></div><p class="desc">影片為實作操作畫面。</p>
+        </div>
+        <div class="timeline-item content-update" id="circuit-design">
+          <h3>電路設計與應用｜二極體與電晶體實驗</h3>
+          <div class="date">小組課程實作</div>
+          <div class="desc">整理二極體順向／逆向偏壓與 V-I 曲線、電晶體操作區及電路模擬。實作過程比較電阻與電壓設定，追查交流電有效值輸入差異造成的結果偏差，累積電路驗證與除錯經驗。</div>
+          <div class="tech-stack"><span class="tech-label">電路模擬</span><span class="tech-label">二極體</span><span class="tech-label">電晶體</span><span class="tech-label">除錯</span></div>
+
+        </div>
+        <div class="timeline-item content-update" id="post-humanism">
+          <h3>機器與人類的界線｜Post-Humanism</h3>
+          <div class="date">生成美學與數位時代的藝術實踐｜小組創作</div>
+          <div class="desc">以 2049 年人機共存為背景，探索身體改造、意識上傳與科技倫理。團隊以 ChatGPT 協助發展提示詞、腳本與旁白，由教師協助以 Sora 產生影像素材，再以 CapCut 進行剪輯、字幕、配樂及節奏調整；作品重點為 AI 協作流程與人文反思。</div>
+          <div class="tech-stack"><span class="tech-label">生成式 AI</span><span class="tech-label">Prompt 設計</span><span class="tech-label">Sora</span><span class="tech-label">CapCut</span><span class="tech-label">敘事與剪輯</span></div>
+
+        </div>
+        <div class="timeline-item content-update" id="notebooklm-study">
+          <h3>NotebookLM｜應用與比較分析</h3>
+          <div class="date">小組課程報告</div>
+          <div class="desc">與李意玲共同整理以來源資料為核心的 AI 研究工作流程，探討資料匯入、摘要、問答、來源回溯與多種內容輸出，並比較其他 AI 工具的使用情境、優缺點及查證方式。</div>
+          <div class="tech-stack"><span class="tech-label">工具比較</span><span class="tech-label">資料整理</span><span class="tech-label">來源查證</span><span class="tech-label">簡報表達</span></div>
+
+        </div>
+        <div class="timeline-item content-update" id="uav-literature">
+          <h3>無人機公共監控｜三維點雲與神經模糊分類器</h3>
+          <div class="date">文獻導讀報告</div>
+          <div class="desc">導讀「Drone-based Public Surveillance Using 3D Point Clouds and Neuro-Fuzzy Classifier」，整理影像前處理、YOLO 人物偵測、骨架與多特徵擷取、QDA 及神經模糊分類流程。此項為既有文獻的課堂整理，原論文的實驗成果不列為個人研發成績。</div>
+          <div class="tech-stack"><span class="tech-label">文獻閱讀</span><span class="tech-label">UAV</span><span class="tech-label">3D Point Clouds</span><span class="tech-label">QDA</span><span class="tech-label">Neuro-Fuzzy</span></div>
+
+        </div>
+        <div class="timeline-item content-update" id="medical-ai-study">
+          <h3>人工智慧在醫學中的應用｜因果性與可解釋性</h3>
+          <div class="date">課程報告</div>
+          <div class="desc">整理醫療 AI 的應用情境，從因果推論、模型可解釋性、資料偏差與隱私等角度討論研究挑戰，練習文獻彙整與跨領域議題表達。</div>
+          <div class="tech-stack"><span class="tech-label">醫療 AI 議題</span><span class="tech-label">可解釋性</span><span class="tech-label">因果推論</span><span class="tech-label">研究倫理</span></div>
+
+        </div>
+        <div class="timeline-item content-update" id="museum-study">
+          <h3>新科技媒體下的博物館、觀眾與組織變革</h3>
+          <div class="date">與曾榆翔共同完成之課程報告</div>
+          <div class="desc">從數位科技與新媒體的角度，整理博物館展示、觀眾互動、線上參與及組織轉型等議題，透過案例分析練習將技術發展與文化場域連結。</div>
+          <div class="tech-stack"><span class="tech-label">數位轉型</span><span class="tech-label">新媒體</span><span class="tech-label">案例分析</span></div>
+
+        </div>
+        <div class="timeline-item content-update" id="ecommerce-study">
+          <h3>網路購物｜電子商務與使用者行為</h3>
+          <div class="date">計算機概論｜小組課程報告</div>
+          <div class="desc">與沈立承、曾榆翔共同整理電子商務的應用、消費者購物動機、便利性及交易安全與個人隱私議題，培養基礎資訊素養與團隊簡報能力。</div>
+          <div class="tech-stack"><span class="tech-label">電子商務</span><span class="tech-label">資訊素養</span><span class="tech-label">使用者行為</span></div>
+
+        </div>
+    </div></section>
   </main>
-  <button id="back-to-top" aria-label="回到頂端">▲</button>
   <footer>
-    © 2025 曾鼎翔 | Powered by GitHub Pages
+    © 2026 曾鼎翔 | Powered by GitHub Pages
   </footer>
-  <script>
-    const topBtn = document.getElementById('back-to-top');
-    window.addEventListener('scroll', () => {
-      topBtn.style.display = window.scrollY > 400 ? 'block' : 'none';
-    });
-    topBtn.onclick = () => window.scrollTo({ top:0, behavior:'smooth' });
-  </script>
   <script src="enhancements.js"></script>
 </body>
 </html>

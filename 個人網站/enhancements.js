@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', () => {
     const scrollTop = window.pageYOffset;
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const scrollPercent = (scrollTop / docHeight) * 100;
+    const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
     progressBar.style.width = scrollPercent + '%';
     // Back to top
     if (scrollTop > window.innerHeight) {
@@ -23,6 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const backBtn = document.createElement('button');
   backBtn.id = 'back-to-top';
   backBtn.innerHTML = '↑';
+  backBtn.setAttribute('aria-label', '回到頂端');
   document.body.appendChild(backBtn);
   backBtn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

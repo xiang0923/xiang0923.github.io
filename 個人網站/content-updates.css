@@ -1,0 +1,45 @@
+/* Content additions use the original black/gold palette and existing components. */
+.content-update .date { position: static; margin: .3rem 0 .6rem; }
+.content-update .desc strong { color: var(--light); }
+.cert-card .cert-detail { font-size: .95rem; line-height: 1.65; margin: .7rem 0; }
+.cert-card.content-update img { object-fit: contain; }
+.report-preview img, .report-preview video { display: block; width: 100%; height: auto; }
+.report-preview video { max-height: 600px; border-radius: 10px; background: #111; }
+.home-main { padding: 0; }
+[id] { scroll-margin-top: 6rem; }
+/* Keep the horizontal timeline while allowing every employer label to remain legible. */
+.horizontal-timeline { overflow-x: auto; justify-content: flex-start; padding-top: 5rem; padding-bottom: 5rem; }
+.horizontal-timeline .event { flex: 0 0 245px; }
+.horizontal-timeline .event .label-top, .horizontal-timeline .event .label-bottom { max-width: 235px; white-space: normal; text-align: center; }
+.timeline-item { overflow-wrap: anywhere; }
+.cert-grid { min-width: 0; }
+@media (max-width: 1000px) {
+  #hero { height: auto; min-height: 100vh; padding-top: 6rem; }
+  .hero-content { flex-direction: column; align-items: center; gap: 3rem; padding: 2rem; }
+  .card-wrapper { width: min(100%, 420px); height: 540px; flex-shrink: 0; }
+  .hero-text { width: 100%; text-align: center; }
+  .hero-text h1 { font-size: clamp(1.9rem, 6vw, 3.5rem); white-space: normal; }
+  .hero-text p { font-size: 1.4rem; }
+  .hero-text button { margin-right: 0; margin-bottom: .8rem; }
+  .timeline-item .date { position: static; margin: .4rem 0; }
+}
+@media (max-width: 700px) {
+  .nav-links { padding: 0 .75rem; gap: .85rem; width: 100%; justify-content: center; }
+  .nav-links a { font-size: .9rem !important; letter-spacing: .5px; }
+  main { padding-left: 1rem; padding-right: 1rem; }
+  .home-main { padding: 0; }
+  .hero-content { padding: 1.5rem; }
+  .card-wrapper { max-width: 300px; height: 420px; }
+  .profile-photo { width: 170px; height: 170px; }
+  .cert-grid { grid-template-columns: minmax(0, 1fr); }
+  .timeline { padding-left: 1rem; }
+  .timeline-item { padding-left: 1.2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  #particle-canvas { display: none; }
+}
+/* Readability fixes for long timeline labels and the shared existing control. */
+.horizontal-timeline { padding-top: 7rem; padding-bottom: 6rem; }
+.horizontal-timeline .event .label-top, .horizontal-timeline .event .label-bottom { width: 220px; }
+#back-to-top.show { display: flex; }

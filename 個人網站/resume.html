@@ -2,14 +2,14 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>曾鼎翔｜履歷</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="enhancements.css">
-  <meta name="description" content="曾鼎翔的個人網站，包括自我介紹、履歷、專案與關於我等內容。">
+  <meta name="description" content="曾鼎翔的學歷、專案技能、跨領域微學程、工作與生醫科技實習、研究發表及獎學金紀錄。">
   <meta property="og:title" content="曾鼎翔｜履歷">
-  <meta property="og:description" content="歡迎瀏覽曾鼎翔的履歷。">
-  <link rel="icon" href="favicon.ico">
+  <meta property="og:description" content="曾鼎翔的學歷、專案技能、跨領域微學程、工作與生醫科技實習、研究發表及獎學金紀錄。">
+
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
   :root { --primary:#FFD700; --dark-bg:#111; --light:#f5f5f5; --section-gap:4rem; --link-font: 1.6rem; }
@@ -175,10 +175,11 @@
 
   footer{text-align:center;padding:2rem 0;color:#777;font-size:0.8rem;}
 </style>
+  <link rel="stylesheet" href="content-updates.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">跳至主內容</a>
-  <nav>
+  <nav aria-label="主要導覽">
     <div class="nav-links">
       <a href="./自我介紹.html">Home</a>
       <a href="./resume.html" class="active">Resume</a>
@@ -190,8 +191,8 @@
     <section class="section" id="education">
       <h2>學歷</h2>
       <div class="timeline-item">
-        <h3>國立臺東大學 綠資系 | 大學日間就讀中</h3>
-        <div class="date">2023/9 – 2027/6</div>
+        <h3>國立臺東大學 綠能與資訊科技學系 | 大學日間就讀中</h3>
+        <div class="date">2023/9 – 2027/6（預計）</div>
       </div>
       <div class="timeline-item">
         <h3>市立松山工農 普通科 | 高中畢業</h3>
@@ -225,9 +226,23 @@
         <span style="background:#222;padding:0.5rem 1rem;border-radius:4px;">熱力學</span>
       </div>
     </section>
+    <section class="section" id="microprograms">
+      <h2>跨領域微學程</h2>
+      <div class="timeline-item content-update"><h3>綠能永續與 AI 資訊科技</h3><div class="date">2026/06｜完成</div><div class="desc">國立臺東大學跨領域微學程。</div></div>
+      <div class="timeline-item content-update"><h3>永續再生能源發展與數位資訊科技應用</h3><div class="date">2026/06｜完成</div><div class="desc">國立臺東大學跨領域微學程。</div></div>
+      <div class="timeline-item content-update"><h3>永續淨零實踐</h3><div class="date">2026/10｜完成</div><div class="desc">國立臺東大學跨領域微學程。</div></div>
+      <div class="timeline-item content-update"><h3>在地數位治理</h3><div class="date">2026/06｜完成</div><div class="desc">國立臺東大學跨領域微學程。</div></div>
+    </section>
+    <section class="section" id="technical-skills">
+      <h2>專案實作技能</h2>
+      <div class="timeline-item"><h3>AI 與資料分析</h3><div class="desc">Python、Pandas、NumPy、LightGBM、特徵工程、交叉驗證；YOLO、OSNet 與多目標追蹤實驗。</div></div>
+      <div class="timeline-item"><h3>韌體與物聯網</h3><div class="desc">ESP32、MicroPython、BMduino、I2C 感測整合、OLED／LCD、HTTP 通訊與 Flask Dashboard。</div></div>
+      <div class="timeline-item"><h3>研究與表達</h3><div class="desc">AirSim 受控實驗、研究指標分析、消融實驗、文獻導讀與研討會口頭發表。</div></div>
+      <p><a href="projects.html">查看專案與課程作品 →</a></p>
+    </section>
     <section class="section" id="experience">
       <h2>工作經驗 & 實習</h2>
-      <div class="horizontal-timeline">
+      <div class="horizontal-timeline" tabindex="0" role="region" aria-label="工作經歷時間軸，可左右捲動">
         <div class="event">
           <div class="label-top">內場PT<br>2023/5 – 2023/6</div>
           <div class="point"></div>
@@ -263,8 +278,10 @@
           <div class="point"></div>
           <div class="label-bottom">曜祥網技股份有限公司</div>
         </div>
+        <div class="event"><div class="label-top">生醫科技見習生<br>2026/7 – 2026/8</div><div class="point"></div><div class="label-bottom">康得漢股份有限公司</div></div>
       </div>
       <div class="detail-list">
+        <div class="timeline-item content-update"><h3>生醫創新科技見習生 – 康得漢股份有限公司</h3><div class="date">2026/07/01 – 2026/08/31</div><div class="sub">115 年青年創業家見習計畫</div><div class="desc">參與生醫科技專案研發、實驗驗證與數據分析，累積跨領域團隊協作與問題解決經驗。</div></div>
         <div class="timeline-item">
           <h3>內場PT – 亞洲藏壽司股份有限公司</h3>
           <div class="sub">日式廚房 ｜ 臺北市信義區</div>
@@ -309,9 +326,23 @@
         </div>
       </div>
     </section>
+    <section class="section" id="honors">
+      <h2>研究發表與榮譽</h2>
+      <div class="timeline-item content-update">
+        <h3>CSME 2026｜第二作者</h3>
+        <div class="date">2026/12/04</div>
+        <div class="desc">室內空氣品質、熱舒適與能耗協同控制，工程論壇 E36-008。<a href="projects.html#csme-2026">查看研究摘要與參與證明 →</a></div>
+      </div>
+      <div class="timeline-item content-update"><h3>CVGIP 2026｜第一作者・口頭發表</h3><div class="date">2026/08 – 2026/09</div><div class="desc">基於精簡化 ML-A2 之 UAV 行人多目標追蹤身分重連。<a href="projects.html#cvgip-2026">查看研究成果 →</a></div></div>
+      <div class="timeline-item"><h3>綠色永續與應用科學創意競賽｜第三名</h3><div class="desc">2025 年競賽團隊成果。</div></div>
+      <div class="timeline-item content-update"><h3>國立臺東大學｜班級幹部嘉獎</h3><div class="date">2025/06 – 2026/06</div><div class="desc">擔任學藝、公關與副班長，於 113 學年度第 2 學期及 114 學年度兩學期各獲嘉獎一次。</div></div>
+      <div class="timeline-item"><h3>西新里獎學金</h3><div class="desc">113、114 學年度品學兼優獎學金。</div></div>
+      <div class="timeline-item"><h3>松山慈祐宮獎學金</h3><div class="desc">112 學年度第 2 學期、113 學年度第 1／2 學期、114 學年度第 1 學期。</div></div>
+      <p><a href="about.html#new-certificates">查看證書與學習紀錄 →</a></p>
+    </section>
   </main>
   <footer>
-    © 2025 曾鼎翔 | Powered by GitHub Pages
+    © 2026 曾鼎翔 | Powered by GitHub Pages
   </footer>
   <script src="enhancements.js"></script>
 </body>
